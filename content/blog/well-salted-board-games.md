@@ -3,10 +3,6 @@ title: "Well Salted Board Games"
 description: "Lorem ipsum dolor sit amet"
 pubDate: "Jun 30 2024 23:54"
 ---
-import { Image } from "astro:assets";
-import berlinDraw from "../../assets/berlin-draw.png";
-import tsCards from "../../assets/ts-cards.jpeg";
-
 While I enjoy a good game of pure chance now and again, I prefer games where
 strategy and tactics rule the day. Even so, I believe there's a time and place
 for luck in board games. Not every game should be chess (or
@@ -31,7 +27,7 @@ theoretically suboptimal openings, but at the highest level, play collapses
 into the same openings again and again.
 
 <figure>
-	<Image class="m-auto w-1/2" src={berlinDraw} alt="The Berlin Draw chess position" quality="low" />
+	<img class="m-auto w-1/2" src="/assets/berlin-draw.png" alt="The Berlin Draw chess position">
 	<figcaption class="m-0 mt-1 md:text-sm">
 	The [Berlin Draw](https://en.wikipedia.org/wiki/Berlin_Defence#Berlin_draw)
 	is perhaps the most common draw in professional chess, requiring just 14
@@ -72,7 +68,7 @@ Twilight Struggle captures the paranoia of the Cold War wonderfully in this
 way.
 
 <figure>
-	<Image class="m-auto w-1/2" src={tsCards} alt="The De-Stalinization and Indo-Pakistani War cards from Twilight Struggle" quality="low" />
+	<img class="m-auto w-1/2" src="/assets/ts-cards.jpeg" alt="The De-Stalinization and Indo-Pakistani War cards from Twilight Struggle">
 	<figcaption class="w-4/5 m-auto mt-1 md:text-sm">
 	The timing and control of key events like De-Stalinization and
 	Indo-Pakistani War can dramatically change the outcome of a game of Twilight Struggle.

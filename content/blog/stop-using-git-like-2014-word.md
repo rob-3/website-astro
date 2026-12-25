@@ -3,10 +3,6 @@ title: "Stop using Git like 2014 Word"
 description: "Lorem ipsum dolor sit amet"
 pubDate: "Jan 31 2024 23:58"
 ---
-import { Image } from "astro:assets";
-import headInTheSand from "../../assets/head-in-the-sand.png";
-import juxtaposition from "../../assets/juxtaposition.png";
-
 > "The road to hell is paved with works-in-progress." — Philip Roth
 
 When I was in middle school, I dreaded working with Word in a team.
@@ -69,7 +65,7 @@ The reason is that **partially-written documents are unfinished, but
 partially-written code is broken**. My coworker's half-finished page 6 doesn't
 impede my own work, but their half-finished `utils.ts` will break the build.
 
-<Image src={juxtaposition} alt="" quality="low" />
+<img src="/assets/juxtaposition.png" alt="">
 
 If we all wrote code in one giant VSCode Live Share, the experience would be
 terrible, because you would never be able to build the project, let alone
@@ -116,7 +112,7 @@ Choosing to ignore conflicting commits until you're done is just sticking your
 head in the sand until merge time.
 
 <figure>
-<Image class="w-1/2 m-auto" src={headInTheSand} alt="An ostrich with it's head in the sand" quality="low" />
+<img class="w-1/2 m-auto" src="/assets/head-in-the-sand.png" alt="An ostrich with it's head in the sand">
     <figcaption>
         <p class="m-0 md:text-base">Most engineers during the development process.</p>
     </figcaption>

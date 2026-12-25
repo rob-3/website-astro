@@ -3,9 +3,6 @@ title: "The Right Default Branch Name"
 description: "Lorem ipsum dolor sit amet"
 pubDate: "Sun May 28 2023 19:28"
 ---
-import { Image } from "astro:assets";
-import records from "../../assets/pexels-robin-mcpherson-908965.jpeg";
-
 `master`, `main`, `trunk`, `develop` -- there are many names people use for
 their default branch. Which should you choose?
 
@@ -23,7 +20,7 @@ major projects started changing their default branch name
 to avoid the master-slave terminology.
 
 <p>
-<Image src={records} alt="Records" quality="low" />
+<img src="/assets/pexels-robin-mcpherson-908965.jpeg" alt="Records">
 </p>
 
 <aside>

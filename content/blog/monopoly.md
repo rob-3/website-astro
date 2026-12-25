@@ -3,10 +3,6 @@ title: "Game Review: Monopoly"
 description: "Lorem ipsum dolor sit amet"
 pubDate: "Feb 29 2024 22:09"
 ---
-import { Image } from "astro:assets";
-import taxes from "../../assets/taxes.png";
-import secondPrize from "../../assets/second-prize.webp";
-
 Monopoly -- a classic American board game. And a classic case study in poor
 game design.
 
@@ -84,7 +80,7 @@ usually come with [a refund](https://www.irs.gov/how-to-file-your-taxes-step-by-
 or at least a cool game concept.
 
 <figure class="m-8">
-    <Image class="m-auto w-1/2" src={taxes} alt="Taxes" quality="low" />
+    <img class="m-auto w-1/2" src="/assets/taxes.png" alt="Taxes">
     <figcaption>
         <p class="m-0 mt-1 md:text-base">Few life experiences can rival the early game monotony of Monopoly.</p>
     </figcaption>
@@ -174,7 +170,7 @@ complexity.
 Instead, we get this:
 
 <figure class="m-8">
-    <Image class="m-auto w-1/2" src={secondPrize} alt="Second prize in a beauty contest" quality="high" />
+    <img class="m-auto w-1/2" src="/assets/second-prize.webp" alt="Second prize in a beauty contest">
     <figcaption>
         <p class="text-xs">Image credit: <a href="https://fiftyfourandahalf.com/2013/03/11/second-prize-in-a-beauty-contest/">https://fiftyfourandahalf.com/2013/03/11/second-prize-in-a-beauty-contest/</a></p>
     </figcaption>

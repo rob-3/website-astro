@@ -3,13 +3,6 @@ title: "Game Review: Dune: Imperium"
 description: "Lorem ipsum dolor sit amet"
 pubDate: "May 31 2024 22:28"
 ---
-import { Image } from "astro:assets";
-import hand from "../../assets/bad-hand.jpeg";
-import box from "../../assets/nice-box.jpeg";
-import duncan from "../../assets/duncan-idaho.jpeg";
-import iconGuide from "../../assets/icon-guide.jpeg";
-import machinations from "../../assets/machinations.jpeg";
-
 _Dune: Imperium_ captures _Dune_'s subtle dance of political intrigue and outright
 conflict in a game with a delightful mix of deck-building, combat, and worker
 placement.
@@ -23,7 +16,7 @@ of a nice cardboard insert in the box that prevents the game board from sliding
 around inside.
 
 <figure class="m-8">
-    <Image class="m-auto w-1/2" src={box} alt="The Dune Imperium board in its box slot" quality="low" />
+    <img class="m-auto w-1/2" src="/assets/nice-box.jpeg" alt="The Dune Imperium board in its box slot">
     <figcaption>
         <p class="m-0 mt-1 md:text-base">It's nice when a game has a properly sized slot for the board.</p>
     </figcaption>
@@ -50,7 +43,7 @@ back of the rules that explains all of the symbols; something about endgame
 cards there would be a welcome addition.
 
 <figure class="m-8">
-    <Image class="m-auto w-1/2" src={iconGuide} alt="The icon guide from the last page of Dune: Imperium's rules." quality="low" />
+    <img class="m-auto w-1/2" src="/assets/icon-guide.jpeg" alt="The icon guide from the last page of Dune: Imperium's rules.">
     <figcaption>
         <p class="m-0 mt-1 md:text-base">The icon guide is incredibly useful.</p>
     </figcaption>
@@ -88,7 +81,7 @@ construction. I've won multiple games against otherwise shoe-in winners who
 were locked out of the Heighliner space on the final turn.
 
 <figure class="m-8">
-    <Image class="m-auto w-1/2" src={hand} alt="Hand of all yellow triangle cards" quality="low" />
+    <img class="m-auto w-1/2" src="/assets/bad-hand.jpeg" alt="Hand of all yellow triangle cards">
     <figcaption>
         <p class="m-0 mt-1 md:text-base">Looks like we're going to yellow triangle this turn...</p>
     </figcaption>
@@ -122,7 +115,7 @@ right. The competition between players for conflict rewards, cards, and faction
 alliances works well, and is the crux of the game.
 
 <figure class="m-8">
-    <Image class="m-auto w-1/2" src={machinations} alt="The Machinations combat rewards card from Dune: Imperium" quality="low" />
+    <img class="m-auto w-1/2" src="/assets/machinations.jpeg" alt="The Machinations combat rewards card from Dune: Imperium">
     <figcaption>
         <p class="m-0 mt-1 md:text-base">Even the combat rewards can offer players options.</p>
     </figcaption>
@@ -168,7 +161,7 @@ through the symbols. Designers should look to _Dune: Imperium_ as an example of
 how to balance text against symbols.[^bang]
 
 <figure class="m-8">
-    <Image class="m-auto w-1/2" src={duncan} alt="The Duncan Idaho card from Dune: Imperium. It has the symbol of a water drop with an arrow to a grey cube and green card. There is a second row with a water drop and two sword icons." quality="low" />
+    <img class="m-auto w-1/2" src="/assets/duncan-idaho.jpeg" alt="The Duncan Idaho card from Dune: Imperium. It has the symbol of a water drop with an arrow to a grey cube and green card. There is a second row with a water drop and two sword icons.">
     <figcaption>
         <p class="m-0 mt-1 md:text-base">Complex cards can be described entirely or mostly with symbols.</p>
     </figcaption>

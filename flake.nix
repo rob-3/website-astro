@@ -11,17 +11,29 @@
       let
         pkgs = nixpkgs.legacyPackages.${system};
 
-        projectName = "website-astro";
+        projectName = "website";
         version = "0.1.0";
 
       in
       {
-        packages.default = pkgs.buildNpmPackage {
+        packages.default = pkgs.stdenv.mkDerivation {
           pname = projectName;
           inherit version;
           src = ./.;
 
-          npmDepsHash = "sha256-FTgQe6un8kH4h+Q6dOPNSpjgs54tq6iGRxmfANjbNKU=";
+          nativeBuildInputs = [
+            pkgs.babashka
+            pkgs.pandoc
+            pkgs.libwebp
+          ];
+
+          buildPhase = ''
+            runHook preBuild
+            export HOME=$TMPDIR
+            export LANG=C.UTF-8
+            bb build.clj
+            runHook postBuild
+          '';
 
           installPhase = ''
             runHook preInstall
@@ -33,7 +45,10 @@
 
         devShells.default = pkgs.mkShell {
           buildInputs = [
-            pkgs.nodejs
+            pkgs.babashka
+            pkgs.pandoc
+            pkgs.libwebp
+            pkgs.python3
           ];
         };
       });
