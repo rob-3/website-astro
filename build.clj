@@ -356,43 +356,6 @@
          "</main></div>")]
     (render-layout {:title (:title post) :body body})))
 
-(defn check-email-page []
-  (let [body
-        (str
-         "<div class=\"center-wrap\"><main class=\"panel text-center\">"
-         "Please check your email to confirm your subscription."
-         "</main></div>")]
-    (render-layout {:title "Email submitted!" :body body})))
-
-(def verify-email-script
-  (str
-   "<script defer>\n"
-   "document.addEventListener(\"DOMContentLoaded\", () => {\n"
-   "  const output = document.getElementById(\"output\");\n"
-   "  const params = new URLSearchParams(window.location.search);\n"
-   "  const uuid = params.get(\"uuid\");\n"
-   "  if (uuid) {\n"
-   "    (async () => {\n"
-   "      const { result } = await fetch(\n"
-   "        `https://email-worker.rob-3.workers.dev/verify-email?uuid=${uuid}`,\n"
-   "        { method: \"POST\" },\n"
-   "      ).then((res) => res.json());\n"
-   "      output.innerHTML = result;\n"
-   "    })();\n"
-   "  }\n"
-   "});\n"
-   "</script>"))
-
-(defn verify-email-page []
-  (let [body
-        (str
-         "<div class=\"center-wrap\"><main class=\"panel text-center\">"
-         "<div id=\"output\">Loading...</div>"
-         "</main></div>")]
-    (render-layout {:title "Verify your email"
-                    :body body
-                    :head verify-email-script})))
-
 ;; ---------------------------------------------------------------------------
 ;; Feeds / metadata
 ;; ---------------------------------------------------------------------------
@@ -418,8 +381,7 @@
 
 (defn sitemap-urls [posts]
   (concat ["/" "/blog/"]
-          (map :path (sort-by :slug posts))
-          ["/check-email/" "/verify-email/"]))
+          (map :path (sort-by :slug posts))))
 
 (defn sitemap-0-xml [posts]
   (str "<?xml version=\"1.0\" encoding=\"UTF-8\"?>"
@@ -451,12 +413,10 @@
     (write-file! (pth dist "blog" "index.html") (blog-index-page posts))
     (doseq [post posts]
       (write-file! (pth dist "blog" (:slug post) "index.html") (blog-post-page post)))
-    (write-file! (pth dist "check-email" "index.html") (check-email-page))
-    (write-file! (pth dist "verify-email" "index.html") (verify-email-page))
     (write-file! (pth dist "404.html") "<!DOCTYPE html><p>404 Not Found</p>")
     (write-file! (pth dist "rss.xml") (rss-xml (sort-by :slug posts)))
     (write-file! (pth dist "sitemap-index.xml") sitemap-index-xml)
     (write-file! (pth dist "sitemap-0.xml") (sitemap-0-xml posts))
-    (println (str "Built " (+ 5 (count posts)) " pages to " dist))))
+    (println (str "Built " (+ 3 (count posts)) " pages to " dist))))
 
 (build)
