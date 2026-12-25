@@ -21,7 +21,7 @@
           inherit version;
           src = ./.;
 
-          npmDepsHash = "sha256-FJta/3otgip4gcoUyhX3UVCWrX54E8ntHqEk8mhobPU=";
+          npmDepsHash = "sha256-FTgQe6un8kH4h+Q6dOPNSpjgs54tq6iGRxmfANjbNKU=";
 
           installPhase = ''
             runHook preInstall

@@ -1,0 +1,35 @@
+---
+import RepoCard from "./RepoCard.astro";
+import type { GitHubRepositoryData } from "./GitHubRepositoryData";
+
+interface Props {
+  repos: GitHubRepositoryData[];
+}
+
+const { repos } = Astro.props;
+---
+
+<div class="cards">
+  {
+    repos.map((repo) => (
+      <div class="card">
+        <RepoCard repo={repo} />
+      </div>
+    ))
+  }
+</div>
+
+<style>
+  .card {
+    width: 20em;
+    font-size: 0.875em;
+    height: 9.043em;
+  }
+  .cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    font-size: 1rem;
+  }
+</style>
